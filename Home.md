@@ -12,7 +12,11 @@ Clique aqui para gerar a API Key do Gemini
 
 Clique aqui para acessar o [Google](https://policies.google.com/privacy?hl=pt-BR) AI Studio
 
-Cronograma Aula 01: Mergulhando no Gemini, a IA do Google
+live de abertura > https://youtube.com/live/XTF7DJSwyYM
+
+
+Cronograma 
+Aula 01: Mergulhando no Gemini, a IA do Google
 
 Assistir
 
