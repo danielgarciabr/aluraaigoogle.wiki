@@ -8,6 +8,8 @@ Aula 03
 
 https://www.youtube.com/watch?v=kk236Kcm_p4
 
+aulão de python > https://www.youtube.com/watch?v=j_0HRH7gZtA
+
 
 Explorando os parâmetros do Google AI Studio
 
